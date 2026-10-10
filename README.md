@@ -1,20 +1,18 @@
 **Hey there!! 👋,**
 
-I’m Jesus! I'm a Computer Science student and a Full-Stack Developer specializing in game development.
+I’m Jesus! a Front-end developer currently learning HTML ,CSS , & JavaScript
 
 
-**Currently focusing on :** `UI/UX Building` • `Modeling Assets` • `Front-end & Back-end Development`
+**Currently focusing on :** `UI/UX Building` • `Front-end Development`
 
-also working towards CS major!
 
 #
 
-**Tools & Programs :** `Cursor` • `VS Code` • `Figma` • `Blender`
+**Tools & Programs :** `Cursor` • `VS Code` • `Figma`
 
 #
 
-**About me & My Goals!**
-
+**About me**
 
 Speaks 2 Languages (Spanish & English)
 
