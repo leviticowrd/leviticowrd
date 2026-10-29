@@ -1,19 +1,16 @@
-**Hey there!! 👋,**
+**HeyHey! 🫠,**
 
-I’m Jesus! a Front-end developer currently learning HTML ,CSS , & JavaScript
+I'm Jesus, a CS student learning HTML ,CSS , JAVASCRIPT
 
-
-**Currently focusing on :** `UI/UX Building` • `Front-end Development`
-
+**Currently focusing on** • `Front-end Development`
 
 #
 
-**Tools & Programs :** `Cursor` • `VS Code` • `Figma`
+**Tools & Programs** • `Cursor` • `Claude` 
 
-#
+# 
 
-**About me**
+**About Me** • Speaks multiple Languages [Spanish & English]
 
-Speaks 2 Languages (Spanish & English)
 
-**Hobbies:** Car Photography & Creating anything in general
+**Hobbies:** • Car Photography • Gym • Building
