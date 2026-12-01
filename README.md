@@ -1,5 +1,3 @@
-**HeyHey! 🫠,**
-
 I'm Jesus, a CS student learning HTML ,CSS , JAVASCRIPT
 
 **Currently focusing on** • `Front-end Development`
